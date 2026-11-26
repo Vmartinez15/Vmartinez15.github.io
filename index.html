@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#081015">
+<title>Victor Martínez · Soporte técnico y webs en Panamá</title>
+<meta name="description" content="Victor Martínez: reparación de laptops y celulares, soporte en Windows y páginas web. Panamá.">
+<style>
+:root{--bg:#081015;--bg2:#0e1a21;--ink:#e9f1f4;--muted:#93a6b0;--line:#1f323d;--accent:#4cc9f0;--accent-ink:#04222c;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;padding-top:env(safe-area-inset-top,0)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:980px;margin:0 auto;padding:0 22px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:var(--accent);color:var(--accent-ink);padding:8px 12px;z-index:9}
+header{position:sticky;top:0;z-index:5;background:rgba(8,16,21,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:12px;padding-bottom:12px}
+.brand{font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:.01em}
+nav{display:flex;align-items:center;gap:20px}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}nav a:hover{color:var(--ink)}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:700;text-decoration:none;border:2px solid var(--accent);cursor:pointer;font-size:16px;font-family:inherit}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn.ghost{background:transparent;color:var(--accent)}
+nav .btn{padding:7px 16px;font-size:14px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:72px 0 56px}
+h1{font:700 clamp(2.5rem,6.4vw,4.2rem)/1.04 Georgia,"Iowan Old Style",serif;letter-spacing:-.02em;margin:0 0 20px}
+.lead{font-size:1.18rem;color:var(--muted);max-width:50ch;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:30px 0 0}
+.chips li{font-size:14px;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:3px 12px}
+.screen{width:100%;height:auto}
+.pulse{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3.2s ease-out .3s forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.cursor{animation:blink 1.1s steps(2) infinite}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none;stroke-dashoffset:0}.cursor{animation:none}html{scroll-behavior:auto}}
+section{padding:60px 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(1.7rem,4vw,2.3rem)/1.15 Georgia,"Iowan Old Style",serif;margin:0 0 10px}
+.sub{color:var(--muted);margin:0 0 32px;max-width:58ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin:0 0 6px;font-size:1.1rem}.card p{margin:0;color:var(--muted)}
+.proj{display:grid;grid-template-columns:1fr auto;gap:10px 24px;align-items:start}
+.proj h3{font-size:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:12px 0 0}
+.tags li{font-size:13px;color:var(--accent);border:1px solid var(--line);border-radius:6px;padding:1px 9px}
+.plinks{display:flex;flex-direction:column;gap:8px;align-items:flex-end;white-space:nowrap}.plinks a{font-weight:600}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.steps li{counter-increment:s;border-left:2px solid var(--accent);padding-left:16px}
+.steps li::before{content:counter(s);display:block;font:700 1.6rem Georgia,serif;color:var(--accent)}
+.steps h3{margin:2px 0 4px;font-size:1.05rem}.steps p{margin:0;color:var(--muted);font-size:16px}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:36px}
+dl{margin:0}dt{color:var(--muted);font-size:14px}dd{margin:0 0 14px}
+.job{margin:0 0 18px}.job b{display:block}.job span{color:var(--muted);font-size:15px}
+fieldset{border:0;padding:0;margin:0 0 20px}legend{font-weight:700;margin-bottom:10px;padding:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px}
+.opts label{display:flex;gap:10px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}
+.opts input{width:18px;height:18px;accent-color:var(--accent)}
+label.f{display:block;font-weight:700;margin:0 0 6px}
+input[type=text],textarea{width:100%;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:11px 12px;font:inherit;margin-bottom:18px}
+textarea{min-height:110px;resize:vertical}
+.contact p{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:30px 0 calc(40px + env(safe-area-inset-bottom,0));color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+@media (max-width:760px){.hero,.about{grid-template-columns:1fr}.hero{padding-top:40px}nav a:not(.btn){display:none}.proj{grid-template-columns:1fr}.plinks{flex-direction:row}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#inicio">Victor Martínez</a>
+    <nav aria-label="Secciones">
+      <a href="#que-hago">Qué hago</a><a href="#proyectos">Proyectos</a><a href="#como-trabajo">Cómo trabajo</a><a href="#sobre-mi">Sobre mí</a>
+      <a class="btn primary" href="#hablemos">Hablemos</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+<div class="wrap" id="inicio">
+  <div class="hero">
+    <div>
+      <h1>Tu equipo y tu web, funcionando.</h1>
+      <p class="lead">Reparo laptops y celulares, resuelvo fallas de Windows y construyo páginas web. Trabajo desde Panamá y hablas directo conmigo.</p>
+      <div class="btns">
+        <a class="btn primary" href="#hablemos">Escríbeme por WhatsApp</a>
+        <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+      </div>
+      <ul class="chips" aria-label="Servicios">
+        <li>Reparación de laptops</li><li>Celulares</li><li>Windows</li><li>Soporte de POS</li><li>Páginas web</li>
+      </ul>
+    </div>
+    <svg class="screen" viewBox="0 0 360 280" role="img" aria-label="Laptop con una pantalla de diagnóstico y una línea de pulso">
+      <rect x="40" y="20" width="280" height="180" rx="12" fill="#0e1a21" stroke="#2a4655" stroke-width="3"/>
+      <rect x="54" y="34" width="252" height="152" rx="6" fill="#06151b"/>
+      <text x="68" y="62" fill="#93a6b0" font-family="monospace" font-size="13">diagnóstico</text>
+      <text x="68" y="62" fill="#4cc9f0" font-family="monospace" font-size="13" class="cursor" dx="82">▌</text>
+      <path class="pulse" d="M64 140 H120 L136 104 L156 168 L174 120 L190 140 H296" fill="none" stroke="#4cc9f0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="68" y="178" fill="#93a6b0" font-family="monospace" font-size="12">Windows · drivers · batería</text>
+      <path d="M14 214 H346 L326 238 H34 Z" fill="#12242d" stroke="#2a4655" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="150" y="216" width="60" height="6" rx="3" fill="#2a4655"/>
+    </svg>
+  </div>
+
+  <section id="que-hago" aria-labelledby="t1">
+    <h2 id="t1">Qué puedo hacer por ti.</h2>
+    <p class="sub">Todo parte de lo que necesitas resolver. Esto es lo que más hago.</p>
+    <div class="grid">
+      <div class="card"><h3>Laptop que no enciende o va lenta</h3><p>Diagnostico la falla, reemplazo piezas como pantalla, batería o conectores, y optimizo el rendimiento.</p></div>
+      <div class="card"><h3>Celular con pantalla o batería dañada</h3><p>Reemplazo de pantallas, baterías y conectores de carga.</p></div>
+      <div class="card"><h3>Windows limpio y bien configurado</h3><p>Instalación limpia de Windows 10 y 11, drivers y programas listos para usar.</p></div>
+      <div class="card"><h3>Soporte para tu punto de venta</h3><p>Experiencia con SAP, sistemas POS y terminales de datos en inventarios y caja.</p></div>
+      <div class="card"><h3>Una página web para tu negocio</h3><p>Una web rápida en el celular que explique lo que haces y lleve a tus clientes directo a tu WhatsApp.</p></div>
+    </div>
+  </section>
+
+  <section id="proyectos" aria-labelledby="t2">
+    <h2 id="t2">Proyectos.</h2>
+    <p class="sub">Proyectos que he construido. Donde el código es público, puedes verlo en GitHub.</p>
+    <div class="grid" id="lista-proyectos" style="grid-template-columns:1fr"></div>
+  </section>
+
+  <section id="como-trabajo" aria-labelledby="t3">
+    <h2 id="t3">Cómo trabajo.</h2>
+    <p class="sub">Un proceso simple, de la primera conversación a la entrega.</p>
+    <ol class="steps">
+      <li><h3>Me cuentas el problema</h3><p>Qué le pasa al equipo o qué necesita tu negocio.</p></li>
+      <li><h3>Reviso y te explico</h3><p>Diagnostico y te digo qué tiene y qué se puede hacer.</p></li>
+      <li><h3>Lo resuelvo</h3><p>Reparo, configuro o construyo, y te mantengo al tanto.</p></li>
+      <li><h3>Te lo dejo listo</h3><p>Lo pruebo contigo y te explico cómo usarlo.</p></li>
+    </ol>
+  </section>
+
+  <section id="sobre-mi" aria-labelledby="t4">
+    <h2 id="t4">Hola, soy Victor.</h2>
+    <div class="about">
+      <div>
+        <p>Soy técnico independiente desde 2022 y estudiante de Licenciatura en Sistemas y Programación. He trabajado con clientes reparando equipos y también en inventarios y caja de un supermercado, usando SAP y sistemas POS.</p>
+        <p>Me gusta entender por qué falla algo y dejarlo funcionando bien, ya sea una laptop o una página web.</p>
+        <div class="job"><b>Técnico de hardware y soporte</b><span>Independiente · 2022 – actualidad</span></div>
+        <div class="job"><b>Auxiliar de farmacia y asistente de bodega</b><span>Xtra Farma · Julio 2023 – Julio 2025</span></div>
+        <div class="job"><b>Repartidor en plataformas de delivery</b><span>Independiente · 2025 – actualidad</span></div>
+      </div>
+      <dl>
+        <dt>Desde</dt><dd>Panamá, en español</dd>
+        <dt>Estudios</dt><dd>Sistemas y Programación, UMECIT</dd>
+        <dt>Idiomas</dt><dd>Español nativo · Inglés A2 técnico</dd>
+        <dt>Perfiles</dt>
+        <dd><a href="https://github.com/Vmartinez15">GitHub</a><br><a href="cv.pdf">Descargar CV</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <section id="hablemos" class="contact" aria-labelledby="t5">
+    <h2 id="t5">Cuéntame qué necesitas.</h2>
+    <p class="sub">Marca lo que necesitas y te dejo el mensaje listo para WhatsApp. Tú decides cuándo enviarlo.</p>
+    <fieldset>
+      <legend>¿Qué necesitas?</legend>
+      <div class="opts" id="opts">
+        <label><input type="checkbox" value="reparar una laptop"> Reparar una laptop</label>
+        <label><input type="checkbox" value="reparar un celular"> Reparar un celular</label>
+        <label><input type="checkbox" value="instalar o arreglar Windows"> Instalar o arreglar Windows</label>
+        <label><input type="checkbox" value="soporte para mi negocio"> Soporte para mi negocio</label>
+        <label><input type="checkbox" value="una página web"> Una página web</label>
+        <label><input type="checkbox" value="una oportunidad de trabajo"> Ofrecerme trabajo</label>
+      </div>
+    </fieldset>
+    <label class="f" for="nombre">Tu nombre o el de tu negocio (opcional)</label>
+    <input type="text" id="nombre" autocomplete="name">
+    <label class="f" for="msg">Tu mensaje</label>
+    <textarea id="msg"></textarea>
+    <a class="btn primary" id="wa" href="#">Continuar en WhatsApp</a>
+    <p>¿Prefieres correo? <a href="mailto:victormartinezal15@gmail.com">victormartinezal15@gmail.com</a></p>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap"><span>© <span id="anio"></span> Victor Rodolfo Martínez Alvarez · Panamá</span><span><a href="tel:+50763062613">+507 6306-2613</a></span></div>
+</footer>
+
+<script>
+/* EDITA AQUÍ TUS PROYECTOS (agrega un bloque por cada web).
+   repo = enlace a GitHub · demo = enlace a la página en vivo ("" si no hay) */
+const PROYECTOS = [
+  { nombre:"Psychowell", rubro:"Marketplace de bienestar psicológico", descripcion:"Conecta pacientes con psicólogos verificados: permite reservar y pagar citas en línea, resolver cuestionarios validados (GAD-7, PHQ-9) y llevar un diario terapéutico privado. Los psicólogos gestionan su agenda y los administradores moderan la plataforma.",
+    tecnologias:["React Native","Expo","TypeScript","FastAPI","MongoDB","Stripe"], repo:"", demo:"" },
+  { nombre:"Camarón Ya", rubro:"Plataforma digital de empleos", descripcion:"Conecta trabajadores independientes y empresas en Panamá para ofrecer y conseguir trabajos puntuales o de corto plazo. Incluye verificación de identidad, mensajería en tiempo real y un mapa interactivo de ofertas.",
+    tecnologias:["React","Tailwind CSS","FastAPI","MongoDB","Twilio","Leaflet"], repo:"https://github.com/Vmartinez15/Camaron", demo:"" },
+  { nombre:"Portafolio", rubro:"Sitio web personal", descripcion:"Este mismo sitio: una sola página con mis servicios, mis proyectos y contacto directo por WhatsApp, hecha con HTML, CSS y JavaScript puros y sin librerías externas.",
+    tecnologias:["HTML","CSS","JavaScript"], repo:"https://github.com/Vmartinez15/Vmartinez15.github.io", demo:"https://vmartinez15.github.io" }
+];
+const WHATSAPP = "50763062613"; /* tu número con código de país, sin + */
+
+const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+const lista = document.getElementById("lista-proyectos");
+PROYECTOS.forEach(p => {
+  const card = el("article", "card proj"), info = el("div");
+  info.append(el("h3", "", p.nombre), el("p", "", p.rubro + " · " + p.descripcion));
+  const tags = el("ul", "tags"); p.tecnologias.forEach(t => tags.appendChild(el("li", "", t))); info.appendChild(tags);
+  const links = el("div", "plinks");
+  [["Ver página en vivo", p.demo], ["Ver código", p.repo]].forEach(([txt, href]) => { if (href) { const a = el("a", "", txt); a.href = href; links.appendChild(a); } });
+  card.append(info, links); lista.appendChild(card);
+});
+
+const msg = document.getElementById("msg"), nombre = document.getElementById("nombre"), wa = document.getElementById("wa");
+let editado = false;
+function armar() {
+  const marcadas = [...document.querySelectorAll("#opts input:checked")].map(i => i.value);
+  let t = "Hola, Victor. Vi tu portafolio";
+  t += marcadas.length ? " y necesito: " + marcadas.join(", ") + "." : " y quiero hablar contigo.";
+  if (nombre.value.trim()) t += " Soy " + nombre.value.trim() + ".";
+  return t;
+}
+function actualizar() { if (!editado) msg.value = armar(); wa.href = "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(msg.value); }
+document.querySelectorAll("#opts input").forEach(i => i.addEventListener("change", actualizar));
+nombre.addEventListener("input", actualizar);
+msg.addEventListener("input", () => { editado = true; actualizar(); });
+actualizar();
+document.getElementById("anio").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
